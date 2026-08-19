@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "747105431695",
+    "project_id": "uniyat-efd11",
+    "storage_bucket": "uniyat-efd11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747105431695:android:94491b64f63f307bf5c0fa",
+        "android_client_info": {
+          "package_name": "com.hm.bottomnavigation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCByLy2X-GAmYM9pzdilmmBgfVzI43azcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747105431695:android:af6dbc29a3506bfbf5c0fa",
+        "android_client_info": {
+          "package_name": "com.hm.uniyat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCByLy2X-GAmYM9pzdilmmBgfVzI43azcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
